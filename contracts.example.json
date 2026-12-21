@@ -1,0 +1,4 @@
+[
+  {"name": "Health endpoint", "path": "/health", "expectedStatus": 200, "requiredKeys": ["status"]},
+  {"name": "Unknown route", "path": "/route-that-does-not-exist", "expectedStatus": 404}
+]
